@@ -1,0 +1,127 @@
+2026-11-06 15:15:27,969 - INFO - ===================================
+2026-11-06 15:15:27,969 - INFO - НАЧАЛО ПРАКТИЧЕСКОЙ РАБОТЫ №10
+2026-11-06 15:15:27,969 - INFO - ===================================
+2026-11-06 15:15:27,969 - INFO - Начало теста регистрации
+2026-11-06 15:15:49,360 - INFO - Скриншот сохранен: screenshots\01_registration_form.png
+2026-11-06 15:16:13,286 - INFO - Скриншот сохранен: screenshots\registration_error.png
+2026-11-06 15:16:13,286 - INFO - Registration Test: FAILED. Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff763419ca5]
+	(No symbol) [0x7ff7633194f0]
+	(No symbol) [0x7ff7631a2763]
+	(No symbol) [0x7ff7639fe571]
+	(No symbol) [0x7ff7639fe7cc]
+	(No symbol) [0x7ff763a2c727]
+	(No symbol) [0x7ff7631d5481]
+	(No symbol) [0x7ff7631bb389]
+	(No symbol) [0x7ff7631bc6b3]
+	(No symbol) [0x7ff7638e5281]
+	(No symbol) [0x7ff76390c4eb]
+	(No symbol) [0x7ff763900ba0]
+	(No symbol) [0x7ff763542eee]
+	(No symbol) [0x7ff763328d35]
+	(No symbol) [0x7ff7633233d4]
+	(No symbol) [0x7ff763323564]
+	(No symbol) [0x7ff76330c79c]
+	(No symbol) [0x7ffeeb50dda7]
+	(No symbol) [0x7ffeec47ee4c]
+
+2026-11-06 15:16:13,301 - INFO - Начало теста поиска
+2026-11-06 15:16:37,196 - INFO - Скриншот сохранен: screenshots\search_error.png
+2026-11-06 15:16:37,196 - INFO - Search Test: FAILED. Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff763419ca5]
+	(No symbol) [0x7ff7633194f0]
+	(No symbol) [0x7ff7631a2763]
+	(No symbol) [0x7ff7639fe571]
+	(No symbol) [0x7ff7639fe7cc]
+	(No symbol) [0x7ff763a2c727]
+	(No symbol) [0x7ff7631d5481]
+	(No symbol) [0x7ff7631bb389]
+	(No symbol) [0x7ff7631bc6b3]
+	(No symbol) [0x7ff7638e5281]
+	(No symbol) [0x7ff76390c4eb]
+	(No symbol) [0x7ff763900ba0]
+	(No symbol) [0x7ff763542eee]
+	(No symbol) [0x7ff763328d35]
+	(No symbol) [0x7ff7633233d4]
+	(No symbol) [0x7ff763323564]
+	(No symbol) [0x7ff76330c79c]
+	(No symbol) [0x7ffeeb50dda7]
+	(No symbol) [0x7ffeec47ee4c]
+
+2026-11-06 15:16:37,196 - INFO - Начало проверки некорректных данных
+2026-11-06 15:17:02,036 - INFO - Скриншот сохранен: screenshots\invalid_input_error.png
+2026-11-06 15:17:02,037 - INFO - Invalid Input Test: FAILED. Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff763419ca5]
+	(No symbol) [0x7ff7633194f0]
+	(No symbol) [0x7ff7631a2763]
+	(No symbol) [0x7ff7639fe571]
+	(No symbol) [0x7ff7639fe7cc]
+	(No symbol) [0x7ff763a2c727]
+	(No symbol) [0x7ff7631d5481]
+	(No symbol) [0x7ff7631bb389]
+	(No symbol) [0x7ff7631bc6b3]
+	(No symbol) [0x7ff7638e5281]
+	(No symbol) [0x7ff76390c4eb]
+	(No symbol) [0x7ff763900ba0]
+	(No symbol) [0x7ff763542eee]
+	(No symbol) [0x7ff763328d35]
+	(No symbol) [0x7ff7633233d4]
+	(No symbol) [0x7ff763323564]
+	(No symbol) [0x7ff76330c79c]
+	(No symbol) [0x7ffeeb50dda7]
+	(No symbol) [0x7ffeec47ee4c]
+
+2026-11-06 15:17:02,037 - INFO - Начало проверки валидации
+2026-11-06 15:17:49,299 - INFO - Скриншот сохранен: screenshots\validation_error.png
+2026-11-06 15:17:49,300 - INFO - Form Validation Test: FAILED. Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff763419ca5]
+	(No symbol) [0x7ff7633194f0]
+	(No symbol) [0x7ff7631a2763]
+	(No symbol) [0x7ff7639fe571]
+	(No symbol) [0x7ff7639fe7cc]
+	(No symbol) [0x7ff763a2c727]
+	(No symbol) [0x7ff7631d5481]
+	(No symbol) [0x7ff7631bb389]
+	(No symbol) [0x7ff7631bc6b3]
+	(No symbol) [0x7ff7638e5281]
+	(No symbol) [0x7ff76390c4eb]
+	(No symbol) [0x7ff763900ba0]
+	(No symbol) [0x7ff763542eee]
+	(No symbol) [0x7ff763328d35]
+	(No symbol) [0x7ff7633233d4]
+	(No symbol) [0x7ff763323564]
+	(No symbol) [0x7ff76330c79c]
+	(No symbol) [0x7ffeeb50dda7]
+	(No symbol) [0x7ffeec47ee4c]
+
+2026-11-06 15:17:49,300 - INFO - Начало проверки навигации
+2026-11-06 15:18:38,318 - INFO - Скриншот сохранен: screenshots\08_navigation.png
+2026-11-06 15:18:38,318 - INFO - Navigation Test: PASSED. Переходы между разделами работают
+2026-11-06 15:18:38,318 - INFO - Начало проверки адаптивности
+2026-11-06 15:18:48,669 - INFO - Скриншот сохранен: screenshots\responsive_390x844.png
+2026-11-06 15:18:48,670 - INFO - Проверено разрешение: 390x844
+2026-11-06 15:18:51,252 - INFO - Скриншот сохранен: screenshots\responsive_768x1024.png
+2026-11-06 15:18:51,252 - INFO - Проверено разрешение: 768x1024
+2026-11-06 15:18:53,929 - INFO - Скриншот сохранен: screenshots\responsive_1366x768.png
+2026-11-06 15:18:53,929 - INFO - Проверено разрешение: 1366x768
+2026-11-06 15:18:53,929 - INFO - Responsive Test: PASSED. Интерфейс проверен при трех разрешениях
+2026-11-06 15:18:53,929 - INFO - Проверка загрузки страницы
+2026-11-06 15:19:05,272 - INFO - Скриншот сохранен: screenshots\09_browser_compatibility.png
+2026-11-06 15:19:05,273 - INFO - Browser Compatibility Test: PASSED. Страница успешно загружена в Chrome
+2026-11-06 15:19:05,273 - INFO - Демонстрация анализа неуспешного теста
+2026-11-06 15:19:40,200 - WARNING - FAILED TEST: обнаружено несовпадение заголовка
+2026-11-06 15:19:40,210 - INFO - RETEST PASSED: проверка успешно пройдена после исправления
+2026-11-06 15:19:40,608 - INFO - Скриншот сохранен: screenshots\11_retest_after_fix.png
+2026-11-06 15:19:40,608 - INFO - Начало регрессионного тестирования
+2026-11-06 15:20:04,668 - INFO - Скриншот сохранен: screenshots\regression_error.png
+2026-11-06 15:20:04,668 - INFO - Regression Test: FAILED. Message: 
+
+2026-11-06 15:20:04,668 - INFO - Тестирование завершено
