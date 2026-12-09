@@ -12,7 +12,7 @@ def home():
             <title>Cloud CI/CD Application</title>
         </head>
         <body>
-            <h1>Cloud Application Successfully Deployed!</h1>
+            <h1>Cloud Application Successfully Updated!</h1>
             <p>CI/CD pipeline is working.</p>
         </body>
     </html>
